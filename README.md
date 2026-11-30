@@ -68,6 +68,7 @@ Use with care:
 - [buywhere-mcp](https://github.com/BuyWhere/buywhere-mcp) - Bridge to BuyWhere's hosted product search; nothing runs locally. `TypeScript` · `MCP` · `verify` · `hosted`
 - [shopsavvy-mcp-server](https://github.com/shopsavvy/shopsavvy-mcp-server) - Bridge to ShopSavvy's hosted product and price lookup. `TypeScript` · `MCP` · `verify` · `hosted`
 - [idealo MCP guide](https://github.com/idealo/mcp-server-guide) - Setup guide and tool schemas for idealo's hosted price-comparison MCP; no server code. `Docs` · `MCP` · `verify` · `hosted`
+- [perklo-mcp](https://github.com/tianrich/perklo-mcp) - Hosted MCP for live UK and US deals, global voucher codes, price checks and luxury list prices. Retailer links are Perklo-tracked. No API key to read. `PHP` · `MCP` · `verify` · `hosted`
 
 ## After you buy
 
